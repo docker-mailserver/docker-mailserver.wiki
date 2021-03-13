@@ -32,7 +32,7 @@ version: '2'
 
 services:
   mail:
-    image: tvial/docker-mailserver:latest
+    image: docker.io/mailserver/docker-mailserver:latest
     hostname: mail
     domainname: domain.com
     container_name: mail
