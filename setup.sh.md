@@ -9,7 +9,7 @@ chmod a+x ./setup.sh
 
 ## Usage
 
-Run `./setup.sh -h` and you'll get some usage information:
+Run `./setup.sh help` and you'll get some usage information:
 
 ``` BASH
 setup.sh Bootstrapping Script
