@@ -140,7 +140,7 @@ spec:
       #      mountPath: /tmp/files
       containers:
       - name: docker-mailserver
-        image: tvial/docker-mailserver:latest
+        image: docker.io/mailserver/docker-mailserver:latest
         imagePullPolicy: Always
         volumeMounts:
           - name: config
